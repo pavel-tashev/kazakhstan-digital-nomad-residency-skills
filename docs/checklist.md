@@ -8,8 +8,9 @@
 | 028/у medical issued | | +3 months |
 | Criminal record issued | | +6 months |
 | Passport valid until (≥180 days at submission) | | |
-| eGov application filed | | +45 days |
-| Originals accepted (талон) | | +45 days |
+| Owner's consent issued | | +6 months |
+| Fingerprint certificate issued | | end of the calendar year |
+| Application accepted at the ЦОН | | from +45 days |
 | B8 visa: pickup / end | | extend 10 days before end |
 | ЭЦП expires | | |
 
@@ -17,7 +18,7 @@
 - [ ] CV (RU)
 - [ ] Motivation letter (RU)
 - [ ] Portfolio (RU)
-- [ ] Photo 35×45 (also as PDF ≤100 KB, photo filling the page)
+- [ ] Photo 35×45
 - [ ] Criminal record ordered (apostille + RU translation if needed)
 - [ ] Application submitted — request №
 - [ ] AI interview done
@@ -25,33 +26,34 @@
 - [ ] Commission done
 - [ ] Petition PDF saved — № / date
 
-## Stage 2 — eGov
+## Stage 2 — folder for the ЦОН
 - [ ] ИИН active (updated for current passport)
-- [ ] Phone in БМГ
-- [ ] Personal ЭЦП (.p12) + backup
-- [ ] NCALayer login works
-- [ ] All form data collected (family, address, full work/education history)
-- [ ] Paid 17 300 ₸ — receipt saved
-- [ ] Submitted — request №
-- [ ] Printed анкета + receipt
-
-## Stage 3 — originals
-- [ ] Landlord's notarized consent (≥183 days, correct wording, РКА)
-- [ ] Landlord's arrival notification filed on egov (current)
-- [ ] 028/у
-- [ ] Criminal record(s) original
-- [ ] Notarized passport copy with RU translation (incl. visa page)
+- [ ] KZ phone number working (SMS)
+- [ ] Owner's notarized consent (no end date, correct wording, РКА; two originals if possible)
+- [ ] Landlord's arrival notification filed on egov (current; spare)
+- [ ] 028/у with stamped photo
+- [ ] Criminal record(s) original, with translation and apostille if needed
+- [ ] Notarized copy or Russian translation of the passport data page
+- [ ] Fingerprint certificate for ВНЖ, this calendar year
 - [ ] Photos ×3
-- [ ] Bank statement (spare)
-- [ ] Paper folder
-- [ ] Талон received — inspector name
-- [ ] Fingerprint certificate «ПМЖ»
+- [ ] Fee 17 300 ₸ paid, original receipt (right district and ИИН)
+- [ ] Copy of the РВП, if you have one
+- [ ] Folder with fastener
+
+## Stage 3 — form and visit
+- [ ] All form data collected and checked (family, address, full study/work history)
+- [ ] Form filled in Word, in Cyrillic, no dashes or abbreviations
+- [ ] Printed, NOT signed
+- [ ] Same Word file on a USB stick
+- [ ] Right ЦОН for the registered address
+- [ ] Documents handed in — acceptance paper, date, number
+- [ ] Noted which originals stayed at the ЦОН
 
 ## Stay
-- [ ] B8 needed? (stay ends before ~45 days after талон)
+- [ ] B8 needed? (stay ends before the decision; allow more than 45 days)
 - [ ] B8 заявление ×2, визовая анкета, fee 30 275 ₸, copies
 - [ ] Passport with B8 collected — valid until
 
 ## Decision
-- [ ] Inspector's call — РПП signed
+- [ ] SMS — РПП collected at the ЦОН
 - [ ] ЦОН — residence card (0.2 МРП)

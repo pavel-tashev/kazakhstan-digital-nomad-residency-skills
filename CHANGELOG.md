@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.0.0] — 2026-12-14
+New application procedure: since 14 December 2026 documents are handed in personally at the ЦОН instead of through eGov.
+- New skill `kz-con-rpp-application`: document package, Word form field by field, state fee, visit to the ЦОН, SMS, plastic card, open questions.
+- `kz-egov-p4109-application` is now the old route, kept for people who filed on eGov earlier.
+- Updated rules: owner's consent without an end date, passport data page only, fingerprint certificate before the visit, fee at a Halyk terminal, copy of the РВП if there is one.
+- Updated roadmap, documents, checklist, FAQ, process overview, landlord message and window phrases.
+- Telegram: how to join the «Digital Nomad» channel and the participants' chat.
+- More details from the Astana Hub guides, and a version badge in the README.
+
+### Not yet verified
+- The ЦОН procedure is based on Astana Hub's guide, form instructions and channel posts; no applicant reports yet.
+- The blank form itself was not checked against the field list.
+- What happens to applications and fees already filed on eGov.
+
 ## [1.0.0] — 2026-12-14
 First public version.
 - 6 skills: roadmap, Astana Hub application, ИИН/ЭЦП/eGov access, eGov P41.09 application, document folder, visa B8.

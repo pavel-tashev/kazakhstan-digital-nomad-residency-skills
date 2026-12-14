@@ -5,7 +5,7 @@
 Open, free skills and a knowledge base that let an AI agent (Claude or any other LLM agent) guide a foreigner step by step to a **Kazakhstan residence permit (ВНЖ / ПМЖ)** through the **Astana Hub Digital Nomad Residency** programme.
 
 > **Unofficial, community‑made.** Not affiliated with Astana Hub, the Ministry of Internal Affairs or any government body. Rules change often — always check the latest Astana Hub announcements and official sources before acting.
-> **Version 1.0.0** · facts last verified in **Almaty, October–December 2026**.
+> **Version 2.0.0** · covers the **ЦОН procedure announced on 14 December 2026** (from Astana Hub's guide, not yet tested by applicants); other facts verified in Almaty, October–December 2026.
 
 ## What's inside
 
@@ -14,8 +14,9 @@ Open, free skills and a knowledge base that let an AI agent (Claude or any other
 | [`kz-vnzh-dnr-roadmap`](skills/kz-vnzh-dnr-roadmap/SKILL.md) | Main guide: stages, deadlines, costs, escalation contacts, agent toolkit. Start here |
 | [`kz-dnr-astana-hub-application`](skills/kz-dnr-astana-hub-application/SKILL.md) | Stage 1: eligibility, CV, motivation letter, portfolio, AI interview, getting the ходатайство |
 | [`kz-ecp-and-egov-access`](skills/kz-ecp-and-egov-access/SKILL.md) | ИИН, personal ЭЦП (digital signature), phone in БМГ, NCALayer troubleshooting |
-| [`kz-egov-p4109-application`](skills/kz-egov-p4109-application/SKILL.md) | Stage 2: the online application on egov.kz (service P41.09) |
-| [`kz-vnzh-documents`](skills/kz-vnzh-documents/SKILL.md) | Paper folder for the migration inspector: criminal record, 028/у, notary, landlord consent and arrival notification, fingerprinting |
+| [`kz-con-rpp-application`](skills/kz-con-rpp-application/SKILL.md) | Stage 2 since 14 Dec 2026: applying in person at the ЦОН — folder, Word form, fee, visit, card |
+| [`kz-egov-p4109-application`](skills/kz-egov-p4109-application/SKILL.md) | Old online route on egov.kz (P41.09), for people who filed before 14 Dec 2026 |
+| [`kz-vnzh-documents`](skills/kz-vnzh-documents/SKILL.md) | Paper folder for the ЦОН: criminal record, 028/у, notary, landlord consent and arrival notification, fingerprinting |
 | [`kz-b8-stay-visa`](skills/kz-b8-stay-visa/SKILL.md) | Staying legal while waiting: visa B8 forms, fee, scripts, fallback |
 
 Plus:
@@ -28,13 +29,13 @@ Plus:
 Astana Hub application ─► AI interview ─► commission ─► ходатайство (valid 6 months)
         │
         ▼
-ИИН + personal ЭЦП ─► eGov P41.09 application + fee 17 300 ₸ ─► wait for inspector's call
+ИИН + paper folder + fingerprint certificate + fee 17 300 ₸ + Word form (printed unsigned + USB)
         │
         ▼
-Originals to district migration service + fingerprints ─► талон ─► (visa B8 if your stay ends)
+In person at the ЦОН of your registered district ─► wait from 45 days ─► (visa B8 if your stay ends)
         │
         ▼
-Decision ─► РПП ─► residence card at ЦОН
+SMS ─► РПП at the ЦОН ─► plastic residence card at the ЦОН
 ```
 
 Details: [docs/process-overview.md](docs/process-overview.md).
@@ -56,7 +57,7 @@ cp -r kazakhstan-digital-nomad-residency-skills/skills/* ~/.claude/skills/
 Each `SKILL.md` is plain Markdown with a short YAML header (`name`, `description`). Load `kz-vnzh-dnr-roadmap` as system context and the others on demand when the description matches the task.
 
 ### What the agent needs to work well
-- **Browser control** (e.g. Claude in Chrome) — to walk through egov.kz together with you. You log in and type passwords yourself; the agent never pays or signs for you.
+- **Browser control** (e.g. Claude in Chrome) — to walk through astanahub.com and egov.kz together with you. You log in and type passwords yourself; the agent never pays or signs for you.
 - **Access to your documents** (a folder or attachments) — to read papers and fill forms.
 - **Document tools** — DOCX/PDF creation and filling.
 - Optional: email connector (drafts to Astana Hub), calendar/reminders (deadlines). Telegram has no connector — the agent drafts, you post.
@@ -67,8 +68,8 @@ Each `SKILL.md` is plain Markdown with a short YAML header (`name`, `description
 | Item | Value |
 |---|---|
 | Petition validity | 6 months from issue |
-| eGov state fee | 17 300 ₸ (4 МРП), КБК 108126, КНП 911 |
-| Legal review term | 45 days (often longer) |
+| State fee | 17 300 ₸ (4 МРП), КБК 108126, КНП 911 |
+| Waiting time after submission | from 45 calendar days |
 | Visa B8 (single entry, ≤90 days) | 30 275 ₸ (7 МРП) |
 | Residence card | 0.2 МРП (865 ₸) |
 | Typical total cost | ~100 000 ₸ |
@@ -90,4 +91,4 @@ Rules change. If something here is outdated or you went through a stage differen
 ---
 
 ### Кратко по‑русски
-Бесплатный неофициальный набор инструкций для AI‑агентов, который пошагово помогает иностранцам получить ВНЖ Казахстана по программе Digital Nomad Residency (Astana Hub): заявка, ИИН и ЭЦП, анкета на eGov (P41.09), документы для миграционной службы, виза B8. Правила часто меняются — сверяйтесь с последними объявлениями Astana Hub.
+Бесплатный неофициальный набор инструкций для AI‑агентов, который пошагово помогает иностранцам получить ВНЖ Казахстана по программе Digital Nomad Residency (Astana Hub): заявка, ИИН и ЭЦП, подача документов и анкеты в ЦОН, виза B8. Правила часто меняются — сверяйтесь с последними объявлениями Astana Hub.

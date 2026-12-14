@@ -1,0 +1,122 @@
+---
+name: "kz-con-rpp-application"
+description: "Apply for the Kazakhstan Digital Nomad ВНЖ (РПП) in person at the ЦОН / Public Service Centre, the procedure since 14 December 2026: document package, Word application form on paper and USB, state fee, visit, SMS, plastic card."
+---
+
+# РПП application at the ЦОН (Digital Nomad route, since 14 Dec 2026)
+
+Companion to `kz-vnzh-dnr-roadmap`. Use when the person holds the ходатайство and has not applied yet. Replaces the online eGov application (`kz-egov-p4109-application`).
+
+Source: Astana Hub guide, form instructions and «Digital Nomad» channel posts of 14 Dec 2026. No applicant reports yet: treat practical details as untested and re‑check the channel before the visit.
+
+Terms: ЦОН = Public Service Centre (PSC). РПП = permanent residence permit (PRP), the decision paper. ВНЖ = the plastic card issued after it.
+
+## The route
+1. Prepare the documents and pay the fee.
+2. Fill in the form in Word. Print it, **do not sign it**, and save the Word file on a USB stick.
+3. Hand everything in personally at the ЦОН of the district of the registered address.
+4. Wait **from** 45 calendar days. An SMS says when the РПП is ready. The migration service may invite the person to an interview.
+5. Collect the РПП at the ЦОН and apply there for the plastic card.
+6. Collect the card at the same ЦОН.
+
+## Step 1 — documents
+Details on getting each paper: `kz-vnzh-documents`.
+| # | Document | Rule |
+|---|---|---|
+| 1 | Ходатайство | submit within 6 months of issue |
+| 2 | ИИН | the applicant's |
+| 3 | Passport | original + notarized paper for the data page only: a copy if the passport is in Cyrillic, a Russian translation if in Latin script; valid ≥180 days on the day of submission |
+| 4 | Owner's notarized consent | original; no end date in the text; used within 6 months of issue; have the address code (РКА) with you |
+| 5 | Medical certificate 028/у | original |
+| 6 | Criminal record certificate(s) | original; country of citizenship + every country lived in for more than 1 year; valid 6 months; notarized Russian or Kazakh translation if in Latin script; Russian certificates need no translation or apostille |
+| 7 | Fingerprint certificate | issued in the calendar year of submission, marked for ВНЖ |
+| 8 | Photo 3.5×4.5 cm | 1 (bring spares) |
+| 9 | State fee receipt | original |
+| 10 | Folder with fastener (папка‑скоросшиватель) | |
+| 11 | Copy of the РВП | only if the person has one |
+| 12 | Application form | printed and unsigned + Word file on USB |
+
+- The certificate year matters around New Year: a fingerprint certificate from December does not fit a submission in January.
+
+## Step 2 — state fee
+- 17 300 ₸ (4 МРП in 2026; the amount follows the МРП, so re‑check it in a new year).
+- Halyk Bank terminal: the applicant's own ИИН · the district where the documents will be submitted · КНП 911 · КБК 108126.
+- Keep the original receipt for the ЦОН officer. The person pays, never the agent.
+
+## Step 3 — the application form
+Astana Hub sends the blank Word form («анкета ВНЖ.docx») in the «Digital Nomad» channel. Use that file; do not recreate it.
+
+**Rules**
+- Fill it in electronically, in Russian (Cyrillic). The full name is given in both Cyrillic and Latin.
+- No abbreviations, no dashes instead of answers, no corrections.
+- Everything must match the passport and the other papers.
+- Do not sign. The signature is put at the ЦОН. (The checklist in the form instructions says «dated and signed»: that is the state after signing at the ЦОН.)
+
+**Fields**
+| # | Field | What to enter |
+|---|---|---|
+| — | Photo | 35×45 mm in the box on page 1 |
+| 1 | Legal status | «Иностранец»; ИИН with its date, place and issuing authority, copied from the ИИН certificate |
+| 2 | Name | as in the passport, Russian and Latin; former names with reason and date |
+| 3 | Birth | full date and country |
+| 4 | Citizenship | current |
+| 5 | Former citizenship | country, when, where and why it ended; otherwise «Не имел(а)» |
+| 6 | Sex | as in the passport |
+| 7 | Marital status | if married or divorced: certificate number, date, place of issue |
+| 8 | Национальность | ethnicity, not citizenship |
+| 9 | Identity document | country, type, number, series if any, issue and expiry dates |
+| 10 | Address and phone in KZ | exactly as in the owner's consent; a working number (the SMS goes there) |
+| 11 | Family | parents, children, brothers, sisters, spouse: wherever they live, in contact or not, living or not. Relationship, name, year and country of birth, citizenship, address, ИИН («Не имеется» if none) |
+| 12 | Earlier РПП applications | «Не обращался(ась)», or when, where and the decision |
+| 13 | Study and work | from the first school year to now, with exact dates, position and organisation, full address; every gap over 3 days gets its own row with the reason |
+| 14 | Criminal record | if none, copy the full sentence printed in the form |
+| — | List of attached documents | only what is really handed in |
+
+**How the agent helps**
+1. Collect all the data into one sheet and have the person confirm it. The stage‑1 timeline and the hints in `kz-egov-p4109-application` (step 2) still help with fields 11 and 13.
+2. Fill in the Word file, keep its layout, render it to PDF and check every page.
+3. Compare names, dates, numbers and the address with the papers.
+4. Save the Word file on the USB stick and print the same version.
+
+Anyone who already filed on eGov must ask the curator what to write in field 12 before applying again.
+
+## Step 4 — the visit
+- Right ЦОН: the one serving the district of the registered address. Check it on 2GIS or by calling 1414.
+- Take: the folder, originals, the printed form, the USB stick, the phone, a pen.
+- Go to the information desk and say what you came for, then take an electronic queue ticket. Allow 1.5–2 hours.
+- The applicant must come in person.
+```
+Здравствуйте! Я хочу подать документы на оформление РПП по программе цифровых кочевников (Digital Nomad Residency, DNR) Astana Hub.
+```
+- Before leaving, ask for written proof of acceptance with the date and number. It may be needed for visa B8:
+```
+Можно, пожалуйста, получить расписку или талон о приёме документов с датой и номером?
+```
+- If the officer does not know the programme, show the Astana Hub guide. If refused, ask what exactly is missing, in writing if possible, and contact the curator.
+
+## Step 5 — after submission
+- The period starts at 45 calendar days; it can take longer.
+- Keep the phone on for the SMS and for calls from the migration service.
+- Do not leave Kazakhstan or overstay. If the current stay ends first → `kz-b8-stay-visa`.
+
+## Step 6 — РПП and plastic card
+Keep the РПП original. Take to the ЦОН, in person:
+1. РПП original.
+2. Owner's notarized consent to permanent registration, original.
+3. Passport original.
+4. Copy of the application form, or birth and marriage certificates, if family data is missing from the electronic form.
+
+Card fee, deadlines and registration afterwards: `kz-vnzh-dnr-roadmap`, stage 5.
+
+## Not clear yet — ask the curator
+- What happens to eGov applications already filed and fees already paid there.
+- Whether the ЦОН returns the owner's consent: the original is needed at submission and again for the card. Until this is clear, ask the notary for two originals.
+- Whether non‑Russian criminal records still need an apostille. The new guide mentions only the translation. Keep the apostille until confirmed.
+- Where to get the fingerprint certificate before the visit (see `kz-vnzh-documents`).
+- What paper the ЦОН gives on acceptance and whether the migration police accept it for visa B8.
+
+## When stuck — escalation
+1. Latest posts in the «Digital Nomad» channel and the participants' chat.
+2. Astana Hub curator, bot «DNR/DNV support», info@astanahub.com.
+3. ЦОН questions: 1414 (voice).
+4. Immigration lawyer if a deadline is close.

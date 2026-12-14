@@ -7,6 +7,8 @@ description: "Help a foreigner in Kazakhstan get an ИИН, a personal ЭЦП di
 
 Used on its own by any foreigner who needs state e‑services, and as a step of the ВНЖ route (`kz-vnzh-dnr-roadmap`). Facts from Almaty, 2026; re‑check on egov.kz and pki.gov.kz before a visit.
 
+> Since 14 Dec 2026 the ВНЖ application goes through the ЦОН on paper, and its guide asks for the ИИН but not for an ЭЦП or eGov login. Get the ИИН and phone first; the ЭЦП is still useful for other e‑services and for checking an old eGov request.
+
 ## Goal state
 1. Active ИИН with up‑to‑date passport data.
 2. KZ mobile number registered to that ИИН in the БМГ (mobile citizens base).
@@ -18,10 +20,10 @@ Check what the person already has before sending them anywhere.
 - Issued or updated at any ЦОН with the passport. A new passport → update the ИИН record first.
 - Passport translation: for non‑Cyrillic passports ЦОН usually wants a notarized Russian translation of the passport. A KZ notary does copy + translation + certification in one visit; the same notarized copy is reused later (migration folder, B8 visa) — make it cover the photo page and the current KZ visa page.
 - After an update, wait ~1 working day before applying for the ЭЦП; same‑day may be refused.
-- Keep the ИИН certificate (Свидетельство о регистрации ИИН): its number, date, issuer and place are asked in eGov forms.
+- Keep the ИИН certificate (Свидетельство о регистрации ИИН): its number, date, issuer and place are asked in the ВНЖ application form.
 
 ## Kazakh bank card
-- Open a Kaspi (or Halyk) card early: the eGov state fee is accepted only from a Kazakh card, and Kaspi is used for most later fees.
+- Open a Kaspi (or Halyk) card early: eGov payments need a Kazakh card, the ВНЖ fee can be paid at a Halyk terminal, and Kaspi is used for most later fees.
 
 ## Phone in the БМГ
 - At the mobile operator's office (passport + ИИН) or a ЦОН. A SIM in the person's name may still be unlinked.

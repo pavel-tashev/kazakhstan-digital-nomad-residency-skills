@@ -1,9 +1,11 @@
 ---
 name: "kz-egov-p4109-application"
-description: "File the Kazakhstan Digital Nomad ВНЖ application on egov.kz (service P41.09) with the person: collect all data first, drive the browser form, signing, payment and upload, then check status."
+description: "Old online route (before 14 December 2026) for the Kazakhstan Digital Nomad ВНЖ: the egov.kz P41.09 application. Use for people who already filed there (status, fee, problems) and as a source of form-filling hints. New applications: kz-con-rpp-application."
 ---
 
 # eGov P41.09 — online application for permanent residence (IT specialists / Digital Nomad)
+
+> **Old procedure.** Since 14 Dec 2026 Astana Hub takes new applications in person at the ЦОН: use `kz-con-rpp-application`. Do not start a new eGov application unless the curator confirms it in writing. Keep this skill for people who filed earlier and for the data hints in step 2.
 
 Companion to `kz-vnzh-dnr-roadmap`. Use when the person holds the ходатайство. Prerequisites from `kz-ecp-and-egov-access`: ИИН, personal ЭЦП (.p12 GOST), NCALayer, phone in БМГ.
 

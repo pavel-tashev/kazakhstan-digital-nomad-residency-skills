@@ -3,7 +3,15 @@
 Channels: Telegram bot «DNR/DNV support» (returns an intake form) · info@astanahub.com (cc support@astanahub.com) · 1818 / +7 7172 73 50 89 · WhatsApp +7 777 522 02 47.
 Rules: factual, numbered questions, no blame, no mention of technical errors. They cannot see eGov status — they relay to the state body.
 
-## Status question (RU + EN)
+## Filed on eGov before the ЦОН procedure (RU)
+```
+Здравствуйте! Я участник программы Digital Nomad Residency, ходатайство № <…> от <…>. Заявку на eGov (P41.09) № <…> я подал(а) <дата>, госпошлина оплачена.
+1. Остаётся ли эта заявка действующей после перехода на подачу через ЦОН?
+2. Если нужно подать документы заново, примут ли прежний чек?
+3. Что указать в пункте 12 новой анкеты?
+```
+
+## Status question, old eGov route (RU + EN)
 ```
 Subject: Digital Nomad Residency — статус заявки № <…> / status of eGov application
 

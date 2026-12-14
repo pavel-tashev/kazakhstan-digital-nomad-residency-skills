@@ -13,14 +13,14 @@ First step of the Kazakhstan ВНЖ route (see `kz-vnzh-dnr-roadmap`). Goal: an 
 - Benefits vs regular ВНЖ: no income proof, no Kazakh language test, no «листок убытия».
 
 ## Process and timing
-0. Before applying: the whole route takes ~3–5 months. Get ИИН, ЭЦП and a Kazakh bank card (Kaspi) early — the eGov fee is accepted only from a Kazakh card. Count the legal stay: visa‑free days (e.g. 90 for some passports) are usually not enough for the whole route, and an application gives no right to stay.
+0. Before applying: the whole route takes ~3–5 months. Get ИИН, ЭЦП and a Kazakh bank card (Kaspi) early — it is needed for state fees. Count the legal stay: visa‑free days (e.g. 90 for some passports) are usually not enough for the whole route, and an application gives no right to stay.
 1. Application on astanahub.com → Digital Nomad Residency (account needed). A service request number is assigned (e.g. #123 456); replies come from a no‑reply address — answer through the site/channels, not by replying to the email.
 2. Moderation: ~5 working days.
 3. AI interview: a voice robot asks personalised questions based on the CV (normal IT interview: work processes, team interaction, research/decisions). Taken at a convenient time within a window.
    - Practice reports (Oct 2026): the AI interview link can arrive the same day; bot «Xenia AI», 5 questions × 4 minutes, camera on, hard skills, each answer scored separately. Other tabs and searching are logged in the report; reading from paper is visible. An unclear question can be repeated. Questions outside your profession → write to the curator (a re‑take was granted after 4 days).
 4. Video interview with the commission (Astana Hub representatives; Astana Hub staff are not on the ministry commission): mostly a formality; next steps explained; added to the participants' closed chat.
-5. Ходатайство from МИИЦР — downloaded from the Astana Hub cabinet. ~15 working days on average from commission (reports range 7–45 days); no guaranteed term. Valid 6 months: stage 2 and originals must be done within it. Check the Kazakh part (university and specialty in Kazakh); if wrong, ask the curator to reissue.
-6. A rejected application is not final at this stage: you can fix the documents and re‑apply immediately (unlike an eGov/migration refusal = 1 year). Most common reason reported: CV/portfolio too short (a half‑page portfolio was rejected; 2–5 pages passed).
+5. Ходатайство from МИИЦР — downloaded from the Astana Hub cabinet. ~15 working days on average from commission (reports range 7–45 days); no guaranteed term. Valid 6 months: the ЦОН application must be submitted within it. Check the Kazakh part (university and specialty in Kazakh); if wrong, ask the curator to reissue.
+6. A rejected application is not final at this stage: you can fix the documents and re‑apply immediately (unlike a migration refusal = 1 year). Most common reason reported: CV/portfolio too short (a half‑page portfolio was rejected; 2–5 pages passed).
 
 ## Application form fields (astanahub.com, Oct 2026 — «Save» keeps a draft)
 | Field | What to enter |
@@ -28,7 +28,7 @@ First step of the Kazakhstan ВНЖ route (see `kz-vnzh-dnr-roadmap`). Goal: an 
 | Type of document | DNResidency if in KZ with ИИН/ЭЦП and from a visa‑free country; DNVisa for visa countries |
 | Last/First/Middle name | Latin, as in the passport; patronymic optional |
 | E‑mail, WhatsApp | the WhatsApp actually read |
-| Passport scan | photo page; must be valid >180 days on the eGov filing day |
+| Passport scan | photo page; must be valid >180 days on the day of the ЦОН application |
 | Profession in IT | one of the 23 below; its code goes into the letter |
 | Portfolio | PDF, 2–5 pages |
 | Photo 35×45 | file; self‑made is fine (white wall, window light, rear camera ~1.5 m, crop 413×531 px) |
@@ -36,7 +36,7 @@ First step of the Kazakhstan ВНЖ route (see `kz-vnzh-dnr-roadmap`). Goal: an 
 | Years/months of experience | total work experience; must match the CV |
 | Employment contract | optional; only if position and dates match the CV |
 | CV, motivation letter | PDF in Russian, English or Kazakh |
-| No criminal record | an electronic certificate is accepted here (paper with wet seal is needed later for eGov) |
+| No criminal record | an electronic certificate is accepted here (the paper original with wet seal is needed later at the ЦОН) |
 | Place of residence | Almaty or Astana |
 | Consent | tick; includes audio and video interview |
 
@@ -56,7 +56,7 @@ Russian versions are safest (lawyer templates are in Russian); English is accept
 ## Agent workflow
 1. Gather sources: existing CV (docx/pdf), LinkedIn text, list of projects, degrees, certificates. Ask the person; never invent employers, dates, projects or metrics.
 2. Fix the declared profession first (one title from the in‑demand list, optionally with an English equivalent in brackets). Use exactly the same title in CV, letter and portfolio.
-3. Build a master timeline of education and work (dates, organisation, role, city). It will be reused for the eGov work‑history section — dates must match everywhere.
+3. Build a master timeline of education and work (dates, organisation, role, city). It will be reused for the work‑history section of the ЦОН form — dates must match everywhere.
 4. Draft the three documents (below), show them, revise, export DOCX + PDF.
 5. Prepare the AI interview: generate 15–20 likely questions from the CV, help the person rehearse concise STAR answers in the interview language.
 6. Track the request number, emails and deadlines in the checklist.
@@ -65,7 +65,7 @@ Russian versions are safest (lawyer templates are in Russian); English is accept
 - Every line is a possible interview question — keep only what the person can talk about for 4 minutes.
 - Formula per bullet: action → number → consequence. Avoid «участвовал», «занимался», «отвечал за», «на мне».
 - Never list others' code or template projects as one's own (interviewers can check git history); label template/learning projects as such.
-- Dates from documents (contracts, registry extracts; for Russians: Госуслуги → СЗИ‑ИЛС). Must match LinkedIn/hh/GitHub/site and later the eGov work history.
+- Dates from documents (contracts, registry extracts; for Russians: Госуслуги → СЗИ‑ИЛС). Must match LinkedIn/hh/GitHub/site and later the work history in the ЦОН form.
 - Explain gaps by name (freelance, study). Using AI agents in work is fine — present it as a method.
 
 ## CV structure (1–2 pages is enough; 2–3 max)
@@ -94,12 +94,12 @@ Older structure (also accepted):
 - Choose projects the person can explain in detail — the AI interview may ask about them.
 
 ## Photo
-- 35×45 mm, plain light background. For later eGov upload the photo PDF must fill the whole page and be ≤100 KB — prepare that version now.
+- 35×45 mm, plain light background. Print several: the ЦОН form, the medical form and visa B8 each need one.
 
 ## After the ходатайство
 - Save the PDF; note № and issue date; compute expiry (+6 months).
 - Join the «Digital Nomad» Telegram channel (https://t.me/+NoVcgIkBWodhYWMy) and the participants' chat if not done yet. The chat invite is in the one‑page guide Astana Hub gives after moderation and the AI assessment; see `kz-vnzh-dnr-roadmap` → Telegram.
-- Next: `kz-ecp-and-egov-access` (ИИН, ЭЦП) and `kz-egov-p4109-application`.
+- Next: `kz-ecp-and-egov-access` (ИИН), `kz-vnzh-documents` and `kz-con-rpp-application`.
 
 ## Interviews — preparation
 - Prepare five stories from the CV: task → what I did personally → stack and why → result in numbers → what I would do differently. Four minutes is long.

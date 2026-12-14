@@ -17,7 +17,7 @@ Use when a person has handed in ПМЖ/ВНЖ documents (has the acceptance talo
 
 ## Where (Almaty example)
 - Отдел миграционной полиции УП Алмалинского района, ул. Карасай батыра 109А, окно 5; weekdays, lunch ~13:00–14:30; go in the morning.
-- A different building from where originals were handed in (ОМС, Толе би 273А). The inspector often writes the address on the fingerprint certificate.
+- A different building from where originals were handed in on the old route (ОМС, Толе би 273А). The inspector often writes the address on the fingerprint certificate.
 - Forms and checklist: https://new.wpk.kz/migration_almaty (English /migration_almaty_en) → «Выдача виз». The police hand out this QR; nothing is submitted online — download, fill, print, bring.
 
 ## Official list (+ additions)
@@ -28,7 +28,7 @@ Use when a person has handed in ПМЖ/ВНЖ documents (has the acceptance talo
 5. Справка о дактилоскопии (copy accepted if the original stayed with ОМС).
 6. Fee receipt.
 7. Photo 3.5×4.5.
-Add: ПМЖ talon (original + copy) — the legal basis; copy of the owner's consent in case they ask about the host.
+Add: ПМЖ talon (original + copy) — the legal basis. If the person applied at the ЦОН (since 14 Dec 2026), bring the acceptance paper from the ЦОН; not tested yet whether it is accepted, so ask the migration police early. Also copy of the owner's consent in case they ask about the host.
 
 ## Filling the заявление
 - Header as in the template (head of the city migration directorate); applicant in Cyrillic genitive + Latin in brackets, DOB, citizenship, passport №, ИИН, address exactly as in the consent (incl. building fraction), mobile, РКА (from the consent).

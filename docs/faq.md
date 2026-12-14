@@ -1,6 +1,12 @@
 # FAQ
 
-**My eGov status hasn't changed for weeks. Was I rejected?**
+**How do I apply now: eGov or ЦОН?** In person at the ЦОН of your registered district, since 14 December 2026. See [kz-con-rpp-application](../skills/kz-con-rpp-application/SKILL.md).
+
+**I already applied on eGov. Do I have to apply again?** The new guide doesn't say. Ask your curator before applying or paying a second time.
+
+**Do I sign the form before the visit?** No. Print it unsigned, sign it at the ЦОН, and bring the Word file on a USB stick.
+
+**I filed on eGov earlier and the status hasn't changed for weeks. Was I rejected?**
 No. A refusal appears explicitly in eGov status/Входящие. The real signal is a phone call from the district migration inspector.
 
 **Can I use my company's ЭЦП?** No, a personal key is required.
@@ -11,7 +17,7 @@ No. A refusal appears explicitly in eGov status/Входящие. The real signa
 
 **Do I need a рапорт участкового or a notarized rent contract?** Not since Dec 2026 — only the owner's notarized consent. If asked, say «не предусмотрен перечнем документов Digital Nomad».
 
-**My visa ends before the decision.** Apply for visa B8 at the district migration police with your талон. Say «виза B8» — clerks may not understand "a document to stay". See `kz-b8-stay-visa`.
+**My visa ends before the decision.** Apply for visa B8 at the district migration police with the paper confirming your documents were accepted (талон). Say «виза B8» — clerks may not understand "a document to stay". See `kz-b8-stay-visa`.
 
 **Who is the host (принимающая сторона) on the visa form?** The property owner — not Astana Hub.
 

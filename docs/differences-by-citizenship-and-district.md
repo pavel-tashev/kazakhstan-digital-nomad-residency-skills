@@ -17,6 +17,8 @@ Contributors: [@pavel-tashev](https://github.com/pavel-tashev) (from the EU), [@
 
 ## By district (Almaty)
 
+> These rows describe the old eGov route, before 14 Dec 2026. New applications go through the ЦОН; there are no district reports for it yet.
+
 | Topic | Алмалинский (Dec 2026) | Бостандыкский (Oct 2026) |
 |---|---|---|
 | Next step after eGov | Inspector called on ~day 45 | No call; weekly visits from day 14 asking about «предодобрение» |

@@ -10,6 +10,11 @@
 | 2026‑12‑01 | Astana Hub channel | Рапорт участкового and notarized rent contract removed (Almaty and Astana same format); only owner's notarized consent |
 | 2026‑12‑01 | Astana Hub channel | Owner's consent ≥183 days, wording «…постоянное проживание и постоянный регистрационный учет…» |
 | 2026‑12‑02 | Astana Hub channel | Fingerprint certificate must be marked «ПМЖ», same calendar year as submission |
-| 2026‑12‑14 | Astana Hub channel | New procedure for applying for the ВНЖ through the ЦОН announced, with a new application form; details to be added |
+| 2026‑12‑14 | Astana Hub channel and guide | New applications go in person through the ЦОН of the registered address, not eGov |
+| 2026‑12‑14 | Astana Hub channel and guide | New Word form: filled in electronically, printed unsigned, plus the file on a USB stick |
+| 2026‑12‑14 | Astana Hub guide | Owner's consent without an end date, valid 6 months from issue; wording «На постановку на постоянный регистрационный учёт» |
+| 2026‑12‑14 | Astana Hub guide | Fingerprint certificate and original fee receipt are part of the folder; fee payable at a Halyk terminal |
+| 2026‑12‑14 | Astana Hub guide | Decision from 45 calendar days, announced by SMS |
+| 2026‑12‑14 | Astana Hub channel | Add a copy of the РВП if you have one |
 
 Add new entries at the bottom with date and source.
