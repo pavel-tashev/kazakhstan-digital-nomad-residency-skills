@@ -14,12 +14,16 @@
 | B8 visa: pickup / end | | extend 10 days before end |
 | ЭЦП expires | | |
 
+## First of all — required
+- [ ] ИИН received, certificate saved (QazETA app or ЦОН)
+- [ ] Registered address: the owner filed the arrival notification, PDF saved
+
 ## Stage 1 — Astana Hub
 - [ ] CV (RU)
 - [ ] Motivation letter (RU)
 - [ ] Portfolio (RU)
 - [ ] Photo 35×45
-- [ ] Criminal record ordered (apostille + RU translation if needed)
+- [ ] Criminal record ordered (non‑Russian: apostille + notarized RU translation)
 - [ ] Application submitted — request №
 - [ ] AI interview done
 - [ ] Joined the «Digital Nomad» Telegram channel (https://t.me/+NoVcgIkBWodhYWMy) and participants' chat (link in the Astana Hub guide)
@@ -32,7 +36,7 @@
 - [ ] Owner's notarized consent (no end date, correct wording, РКА; two originals if possible)
 - [ ] Landlord's arrival notification filed on egov (current; spare)
 - [ ] 028/у with stamped photo
-- [ ] Criminal record(s) original, with translation and apostille if needed
+- [ ] Criminal record(s) original, non‑Russian: with apostille + notarized RU translation
 - [ ] Notarized copy or Russian translation of the passport data page
 - [ ] Fingerprint certificate for ВНЖ, this calendar year
 - [ ] Photos ×3
@@ -46,7 +50,7 @@
 - [ ] Printed, NOT signed
 - [ ] Same Word file on a USB stick
 - [ ] Right ЦОН for the registered address
-- [ ] Documents handed in — acceptance paper, date, number
+- [ ] Documents handed in — receipt (расписка), date, number
 - [ ] Noted which originals stayed at the ЦОН
 
 ## Stay

@@ -4,6 +4,10 @@
 
 **I already applied on eGov. Do I have to apply again?** The new guide doesn't say. Ask your curator before applying or paying a second time.
 
+**What do I need before anything else?** An ИИН and a registered address in Kazakhstan. The ИИН takes 1 working day in the QazETA app or at a ЦОН; the address is registered by the owner of your flat. See [kz-ecp-and-egov-access](../skills/kz-ecp-and-egov-access/SKILL.md).
+
+**Does my criminal record need an apostille?** Yes, unless it was issued in Russia: apostille plus a notarized Russian translation.
+
 **Do I sign the form before the visit?** No. Print it unsigned, sign it at the ЦОН, and bring the Word file on a USB stick.
 
 **I filed on eGov earlier and the status hasn't changed for weeks. Was I rejected?**

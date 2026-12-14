@@ -7,7 +7,7 @@ description: "Guide a foreigner through Kazakhstan permanent residence (ВНЖ/�
 
 Main skill. Find where the person is, what comes next, and load the companion skill for the task:
 - `kz-dnr-astana-hub-application` — stage 1: CV, motivation letter, portfolio, AI interview, commission, ходатайство.
-- `kz-ecp-and-egov-access` — ИИН, personal ЭЦП, phone in БМГ, NCALayer, eGov login.
+- `kz-ecp-and-egov-access` — ИИН, registered address, personal ЭЦП, phone in БМГ, NCALayer, eGov login.
 - `kz-con-rpp-application` — stage 2: applying in person at the ЦОН (since 14 Dec 2026).
 - `kz-egov-p4109-application` — the old online eGov application, for people who filed before 14 Dec 2026.
 - `kz-vnzh-documents` — the paper folder and Russian заявления.
@@ -53,18 +53,19 @@ Check what is available, tell the person what to connect, and work without missi
 1. Citizenship, city and district of residence in KZ (decides offices).
 2. Current legal basis of stay and its expiry (visa type / visa‑free days) — the most urgent deadline.
 3. Stage reached: Astana Hub application (service request №) / ходатайство (№, date) / applied at the ЦОН (date, acceptance paper) or, before 14 Dec 2026, on eGov (№, date, status) / originals handed in (талон) / visa B8 / decision.
-4. What they hold: ИИН, personal ЭЦП, phone in БМГ, criminal record(s) with apostille + translation, 028/у, notarized passport copy, landlord consent, landlord's arrival notification, fingerprint certificate, fee receipt, РВП if any, photos.
+4. What they hold: ИИН, registered address (current arrival notification), personal ЭЦП, phone in БМГ, criminal record(s) with apostille + translation, 028/у, notarized passport copy, landlord consent, landlord's arrival notification, fingerprint certificate, fee receipt, РВП if any, photos.
 5. Lawyer/agent involved? Russian‑speaking helper for visits/calls?
 
 ## Stages
+0. **First of all: an ИИН and a registered address in Kazakhstan.** Nothing at the ЦОН works without both. Check them before any other step and, if one is missing, start there → `kz-ecp-and-egov-access`. Applicants still abroad do this right after arrival.
 1. Astana Hub application → moderation (~5 working days) → AI voice interview → video interview with commission → ходатайство МИИЦР (download from the Astana Hub cabinet). Valid 6 months: documents must be submitted within it. After issue, Astana Hub only relays questions. → `kz-dnr-astana-hub-application`
-2. Prepare: ИИН and a KZ phone number (→ `kz-ecp-and-egov-access`), the paper folder including the fingerprint certificate (→ `kz-vnzh-documents`), fee 17 300 ₸ (4 МРП, МРП 2026 = 4 325 ₸, КБК 108126, КНП 911) at a Halyk terminal, and the Word form.
+2. Prepare: a KZ phone number, the paper folder including the fingerprint certificate (→ `kz-vnzh-documents`), fee 17 300 ₸ (4 МРП, МРП 2026 = 4 325 ₸, КБК 108126, КНП 911) at a Halyk terminal, and the Word form.
 3. Apply in person at the ЦОН of the district of the registered address: printed unsigned form + Word file on USB + folder. Then wait from 45 calendar days for an SMS; an interview with the migration service is possible. → `kz-con-rpp-application`
 4. Stay legal while waiting: visa B8 if the current stay ends before the decision (Almaty Алмалинский: Карасай батыра 109А, окно 5; 30 275 ₸; start ≥10 days before expiry). → `kz-b8-stay-visa`
 5. Decision: SMS → collect the РПП at the ЦОН (old route: the inspector calls → sign РПП (reported 2–8 days after originals in one district; up to 45 days elsewhere)) → ЦОН within ~10 days for the residence card: bring РПП original + copy, owner's consent original, passport, copy of the анкета; fingerprints and photo again; ~865–2 000 ₸ (with acceleration), card in ~7 working days, valid for the passport's term. Register at the address (прописка) within 10 days counted from the date printed on the РПП (may be backdated); over a month without registration = fine and ground for annulment. Extend B8 if the decision is late.
    - Payment at the ЦОН may be Kaspi only: set up the app first. Every co‑owner's consent is needed.
    - Russian citizens: the МВД notification is filed on Госуслуги («Уведомление о приобретении или утрате гражданства иностранного государства»).
-5b. Keeping the ВНЖ: live in KZ ≥183 days in any rolling 12 months; МВД order № 992 allows annulment if not working in the profession for 183 days within 12 months (how remote work for foreign clients is checked is unclear); the owner can deregister you via eGov — check your адресная справка, especially when abroad; moving → register within 10 days. Tax residents with foreign accounts file declarations 250 and 270. The programme was a pilot valid until 31.12.2026 (Astana and Almaty only); check whether it was extended.
+5b. Keeping the ВНЖ: live in KZ ≥183 days in any rolling 12 months; МВД order № 992 allows annulment if not working in the profession for 183 days within 12 months (how remote work for foreign clients is checked is unclear); the owner can deregister you via eGov — check your адресная справка, especially when abroad; moving → register within 10 days. Tax residents with foreign accounts file declarations 250 and 270. The programme was a pilot valid until 31.12.2026 (Astana and Almaty only); no extension was announced as of 14 Dec 2026, so check before planning a submission after that date.
 6. Refusal: migration service or КНБ, no reasons, Astana Hub cannot influence; re‑apply after 1 year.
 
 ### Old route: filed on eGov before 14 Dec 2026

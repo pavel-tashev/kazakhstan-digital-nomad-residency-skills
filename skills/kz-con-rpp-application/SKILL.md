@@ -11,6 +11,12 @@ Source: Astana Hub guide, form instructions and «Digital Nomad» channel posts 
 
 Terms: ЦОН = Public Service Centre (PSC). РПП = permanent residence permit (PRP), the decision paper. ВНЖ = the plastic card issued after it.
 
+## Before you start — both are required
+1. **An ИИН.**
+2. **A registered address in Kazakhstan**, at the flat whose owner gives the consent. It decides which ЦОН takes the documents.
+
+Without both, stop here and get them first → `kz-ecp-and-egov-access`.
+
 ## The route
 1. Prepare the documents and pay the fee.
 2. Fill in the form in Word. Print it, **do not sign it**, and save the Word file on a USB stick.
@@ -28,7 +34,7 @@ Details on getting each paper: `kz-vnzh-documents`.
 | 3 | Passport | original + notarized paper for the data page only: a copy if the passport is in Cyrillic, a Russian translation if in Latin script; valid ≥180 days on the day of submission |
 | 4 | Owner's notarized consent | original; no end date in the text; used within 6 months of issue; have the address code (РКА) with you |
 | 5 | Medical certificate 028/у | original |
-| 6 | Criminal record certificate(s) | original; country of citizenship + every country lived in for more than 1 year; valid 6 months; notarized Russian or Kazakh translation if in Latin script; Russian certificates need no translation or apostille |
+| 6 | Criminal record certificate(s) | original; country of citizenship + every country lived in for more than 1 year; valid 6 months; non‑Russian certificates: apostille + notarized Russian (or Kazakh) translation; Russian certificates need neither |
 | 7 | Fingerprint certificate | issued in the calendar year of submission, marked for ВНЖ |
 | 8 | Photo 3.5×4.5 cm | 1 (bring spares) |
 | 9 | State fee receipt | original |
@@ -97,10 +103,11 @@ Anyone who already filed on eGov must ask the curator what to write in field 12 
 ```
 Здравствуйте! Я хочу подать документы на оформление РПП по программе цифровых кочевников (Digital Nomad Residency, DNR) Astana Hub.
 ```
-- Before leaving, ask for written proof of acceptance with the date and number. It may be needed for visa B8:
+- The ЦОН must give a receipt (расписка) for accepted documents: [Interior Ministry order of 24 Nov 2026, in force since 11 Dec](https://www.zakon.kz/pravo/6540613-izmenilis-pravila-vydachi-inostrantsam-rvp-i-pmzh.html). Do not leave without it; it may be needed for visa B8:
 ```
 Можно, пожалуйста, получить расписку или талон о приёме документов с датой и номером?
 ```
+- Errors or missing papers: under the same order all documents, originals included, are returned and there are 15 working days to fix them. The first visit still counts as the submission date. Not fixed in time → refusal of the documents.
 - If the officer does not know the programme, show the Astana Hub guide. If refused, ask what exactly is missing, in writing if possible, and contact the curator.
 
 ## Step 5 — after submission
@@ -121,9 +128,10 @@ Card fee, deadlines and registration afterwards: `kz-vnzh-dnr-roadmap`, stage 5.
 - What to write in «наименование органа полиции» at the top of the form.
 - What happens to eGov applications already filed and fees already paid there.
 - Whether the ЦОН returns the owner's consent: the original is needed at submission and again for the card. Until this is clear, ask the notary for two originals.
-- Whether non‑Russian criminal records still need an apostille. The new guide mentions only the translation. Keep the apostille until confirmed.
 - Where to get the fingerprint certificate before the visit (see `kz-vnzh-documents`).
-- What paper the ЦОН gives on acceptance and whether the migration police accept it for visa B8.
+- Whether the migration police accept the ЦОН receipt for visa B8.
+- Whether the official consent wording is enough on its own (see `kz-vnzh-documents`).
+- Whether the programme continues after 31 Dec 2026.
 
 ## When stuck — escalation
 1. Latest posts in the «Digital Nomad» channel and the participants' chat.

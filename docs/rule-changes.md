@@ -10,6 +10,9 @@
 | 2026‑12‑01 | Astana Hub channel | Рапорт участкового and notarized rent contract removed (Almaty and Astana same format); only owner's notarized consent |
 | 2026‑12‑01 | Astana Hub channel | Owner's consent ≥183 days, wording «…постоянное проживание и постоянный регистрационный учет…» |
 | 2026‑12‑02 | Astana Hub channel | Fingerprint certificate must be marked «ПМЖ», same calendar year as submission |
+| 2026‑11‑09 | [Interior Ministry order № 825](https://digitalbusiness.kz/2026-11-10/inostrantsi-mogut-poluchit-iin-v-kazahstane-onlayn-za-odin-den-kak-eto-sdelat/) | ИИН through the QazETA app, pilot until 9 Nov 2027 |
+| 2026‑12‑06 | [Interior Ministry order № 884](https://www.zakon.kz/pravo/6540020-oformlenie-iin-inostrantsam-vneseny-izmeneniya-v-pravila.html) | ИИН at the ЦОН: legality of stay is checked; 2 hours to fix errors |
+| 2026‑12‑11 | [Interior Ministry order № 892](https://www.zakon.kz/pravo/6540613-izmenilis-pravila-vydachi-inostrantsam-rvp-i-pmzh.html) | Permanent residence at the ЦОН: receipt on acceptance; papers returned if incomplete, 15 working days to fix |
 | 2026‑12‑14 | Astana Hub channel and guide | New applications go in person through the ЦОН of the registered address, not eGov |
 | 2026‑12‑14 | Astana Hub channel and guide | New Word form: filled in electronically, printed unsigned, plus the file on a USB stick |
 | 2026‑12‑14 | Astana Hub guide | Owner's consent without an end date, valid 6 months from issue; wording «На постановку на постоянный регистрационный учёт» |

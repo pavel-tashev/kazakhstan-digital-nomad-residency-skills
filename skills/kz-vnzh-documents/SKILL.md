@@ -15,7 +15,7 @@ Companion to `kz-vnzh-dnr-roadmap` (stages, deadlines) and `kz-ecp-and-egov-acce
 | 3 | Passport | original + notarized paper for the data page | ≥180 days validity at submission |
 | 4 | Owner's notarized consent | original | no end date; ≤6 months old; wording below; РКА at hand |
 | 5 | Medical 028/у | original | clinics give 1–3 months |
-| 6 | No‑criminal‑record certificate(s) | original | citizenship country + any country lived >1 year; ≤6 months; apostille (see below) + Russian translation if Latin script |
+| 6 | No‑criminal‑record certificate(s) | original | citizenship country + any country lived >1 year; ≤6 months; non‑Russian: apostille + notarized Russian translation |
 | 7 | Fingerprint certificate | original | for ВНЖ; same calendar year; needed before the visit |
 | 8 | Photo 3.5×4.5 | 1 (bring 3) | |
 | 9 | State fee receipt | original | 17 300 ₸, КБК 108126, КНП 911, district of submission |
@@ -32,7 +32,7 @@ Not on the list: рапорт участкового, notarized rent/free‑use 
 - Which: country of citizenship + any country lived in for more than 1 year (except KZ itself; the free KZ one is optional insurance).
 - Timing differs by stage: Astana Hub accepts an electronic certificate; eGov and migration need the paper original. Practice (Oct 2026): the certificate should be ≤4 months old on the eGov filing day (and ≤6 months at originals). An e‑printout stamped by a service centre (e.g. Russian МФЦ) was rejected on eGov («Не соответствует документ о судимости»).
 - Validity: the 14 Dec 2026 guide says 6 months, and certificates from every country lived in for more than 1 year. Earlier Astana Hub guides said 4 months; a certificate ≤4 months old is the safest.
-- Apostille: the new guide mentions only the translation, and says Russian certificates need neither. For other countries keep the apostille until Astana Hub confirms it is not needed.
+- **Non‑Russian certificates must have an apostille and a notarized Russian translation.** The new guide mentions only the translation; do not skip the apostille. Apostille first, then translate, so the translation covers it too. Country outside the Apostille Convention → consular legalisation. Russian certificates need neither.
 - Russian citizens: paper МВД certificate with gerbovaya seal, or via the RF consulate in Almaty (sos.kdmid.ru + almaata.mid.ru, ~6 000 ₸, 5–10 days); no apostille or translation needed. It can be ordered on Госуслуги with pickup at the МВД, also by another person with a power of attorney. Others: apostille/legalisation + notarized Russian translation.
 - Order early (processing + apostille + translation can take weeks). Must be <6 months old on submission day. Paper with wet seal/signature — an e‑service printout without seal is not accepted.
 - Russian translation notarized in the home country was accepted; a KZ notarized translation also works. EAEU (e.g. Russia): no apostille/translation.
@@ -49,7 +49,7 @@ Not on the list: рапорт участкового, notarized rent/free‑use 
 - Visa B8 also uses the visa page, so one translation covering both pages can serve twice. Notary QR is a plus.
 
 ### Landlord: arrival notification (уведомление о прибытии иностранца)
-- The host must register the foreigner's stay at the address (temporary registration). The owner files it on egov.kz («Уведомление о прибытии иностранца») with their own ЭЦП; the foreigner cannot file it for them.
+- The host must register the foreigner's stay at the address (temporary registration). The owner files it on egov.kz («Уведомление о прибытии иностранца») with their own ЭЦП; the foreigner cannot file it for them. Deadline: 3 working days after arrival or a change of address. Also possible at vmp.gov.kz, in the eQonaq app or at the district migration service. This is the registered address needed for the ЦОН.
 - It expires with the visa/stay period; a notification from a previous year is not valid. Re‑file after each new entry or visa (including after receiving B8).
 - Get a PDF/screenshot of the filed notification for the folder; older checklists listed it with the анкета.
 

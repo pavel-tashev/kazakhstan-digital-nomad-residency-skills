@@ -18,13 +18,33 @@ Open, free skills and a knowledge base that let an AI agent (Claude or any other
 
 Version 1 is a snapshot and is no longer updated. If you already applied on eGov, the current version still covers your case: see [`kz-egov-p4109-application`](skills/kz-egov-p4109-application/SKILL.md) and «Old route» in [`kz-vnzh-dnr-roadmap`](skills/kz-vnzh-dnr-roadmap/SKILL.md).
 
+## Before you start
+
+You need both of these before applying at the ЦОН:
+1. **An ИИН** (individual identification number) — free, 1 working day, in the QazETA app or at a ЦОН.
+2. **A registered address in Kazakhstan** — the owner of your flat registers your stay there.
+
+How to get them: [`kz-ecp-and-egov-access`](skills/kz-ecp-and-egov-access/SKILL.md).
+
+## Open questions about the new process
+
+Not answered yet, as of 14 December 2026. If you know an answer, please [open an issue](https://github.com/pavel-tashev/kazakhstan-digital-nomad-residency-skills/issues) with the source.
+
+1. **Earlier eGov applications:** are they and the fees already paid still valid, or must people apply again?
+2. **End of the programme:** the pilot runs until 31 December 2026. Is it extended?
+3. **Fingerprint certificate:** where do you get it before the ЦОН visit?
+4. **Owner's consent:** does the ЦОН return the original, or are two needed? It is required again for the plastic card.
+5. **Consent wording:** is the official phrase «На постановку на постоянный регистрационный учёт» enough on its own?
+6. **Police body line:** what should be written in «наименование органа полиции» at the top of the form?
+7. **Proof for visa B8:** the ЦОН must give a receipt (расписка) for the documents ([order in force since 11 December 2026](https://www.zakon.kz/pravo/6540613-izmenilis-pravila-vydachi-inostrantsam-rvp-i-pmzh.html)). Do the migration police accept it for visa B8?
+
 ## What's inside
 
 | Skill | Use it for |
 |---|---|
 | [`kz-vnzh-dnr-roadmap`](skills/kz-vnzh-dnr-roadmap/SKILL.md) | Main guide: stages, deadlines, costs, escalation contacts, agent toolkit. Start here |
 | [`kz-dnr-astana-hub-application`](skills/kz-dnr-astana-hub-application/SKILL.md) | Stage 1: eligibility, CV, motivation letter, portfolio, AI interview, getting the ходатайство |
-| [`kz-ecp-and-egov-access`](skills/kz-ecp-and-egov-access/SKILL.md) | ИИН, personal ЭЦП (digital signature), phone in БМГ, NCALayer troubleshooting |
+| [`kz-ecp-and-egov-access`](skills/kz-ecp-and-egov-access/SKILL.md) | **Start here if you have no ИИН or registered address.** Also personal ЭЦП (digital signature), phone in БМГ, NCALayer troubleshooting |
 | [`kz-con-rpp-application`](skills/kz-con-rpp-application/SKILL.md) | Stage 2 since 14 Dec 2026: applying in person at the ЦОН — folder, Word form, fee, visit, card |
 | [`kz-egov-p4109-application`](skills/kz-egov-p4109-application/SKILL.md) | Old online route on egov.kz (P41.09), for people who filed before 14 Dec 2026 |
 | [`kz-vnzh-documents`](skills/kz-vnzh-documents/SKILL.md) | Paper folder for the ЦОН: criminal record, 028/у, notary, landlord consent and arrival notification, fingerprinting |
@@ -37,10 +57,13 @@ Plus:
 ## The process at a glance
 
 ```
+ИИН + registered address in Kazakhstan
+        │
+        ▼
 Astana Hub application ─► AI interview ─► commission ─► ходатайство (valid 6 months)
         │
         ▼
-ИИН + paper folder + fingerprint certificate + fee 17 300 ₸ + Word form (printed unsigned + USB)
+Paper folder + fingerprint certificate + fee 17 300 ₸ + Word form (printed unsigned + USB)
         │
         ▼
 In person at the ЦОН of your registered district ─► wait from 45 days ─► (visa B8 if your stay ends)
