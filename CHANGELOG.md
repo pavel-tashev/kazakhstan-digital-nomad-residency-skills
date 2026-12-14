@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+- README: which version to use before and after 14 December 2026.
+- `kz-con-rpp-application` checked against the blank form «анкета ВНЖ.docx»: the criminal record sentence is not printed in the form, so its text is now given; added the police body line, the two signature places and the officer's part.
+
 ## [2.0.0] — 2026-12-14
 New application procedure: since 14 December 2026 documents are handed in personally at the ЦОН instead of through eGov.
 - New skill `kz-con-rpp-application`: document package, Word form field by field, state fee, visit to the ЦОН, SMS, plastic card, open questions.

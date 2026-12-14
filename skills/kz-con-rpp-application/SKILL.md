@@ -50,27 +50,36 @@ Astana Hub sends the blank Word form («анкета ВНЖ.docx») in the «Dig
 - Fill it in electronically, in Russian (Cyrillic). The full name is given in both Cyrillic and Latin.
 - No abbreviations, no dashes instead of answers, no corrections.
 - Everything must match the passport and the other papers.
-- Do not sign. The signature is put at the ЦОН. (The checklist in the form instructions says «dated and signed»: that is the state after signing at the ЦОН.)
+- Do not sign. On the form the officer certifies that it was signed in their presence. (The checklist in the form instructions says «dated and signed»: that is the state after signing at the ЦОН.)
+- There are two places to sign and date: the main declaration and the consent to use personal data. Leave both empty, and leave the officer's part at the end empty («Заявление принято к рассмотрению…»).
+- The form itself also allows handwriting, but Astana Hub asks for the electronic version.
 
 **Fields**
 | # | Field | What to enter |
 |---|---|---|
+| — | «Наименование органа полиции» (line under the title) | the police body that receives the application; the instructions do not explain it, so ask the curator for the exact name, or ask at the ЦОН |
 | — | Photo | 35×45 mm in the box on page 1 |
-| 1 | Legal status | «Иностранец»; ИИН with its date, place and issuing authority, copied from the ИИН certificate |
+| 1 | Legal status | «Иностранец»; ИИН, then the certificate number, date and place of issue and issuing authority, copied from the ИИН certificate |
 | 2 | Name | as in the passport, Russian and Latin; former names with reason and date |
 | 3 | Birth | full date and country |
 | 4 | Citizenship | current |
 | 5 | Former citizenship | country, when, where and why it ended; otherwise «Не имел(а)» |
 | 6 | Sex | as in the passport |
-| 7 | Marital status | if married or divorced: certificate number, date, place of issue |
-| 8 | Национальность | ethnicity, not citizenship |
+| 7 | Marital status | «женат (замужем)», «холост (незамужняя)» or «разведен(а)»; if married or divorced: certificate number, date, place of issue |
+| 8 | Национальность | ethnicity, not citizenship. The form says it is optional («указывается по желанию»), the instructions say to fill it in |
 | 9 | Identity document | country, type, number, series if any, issue and expiry dates |
 | 10 | Address and phone in KZ | exactly as in the owner's consent; a working number (the SMS goes there) |
 | 11 | Family | parents, children, brothers, sisters, spouse: wherever they live, in contact or not, living or not. Relationship, name, year and country of birth, citizenship, address, ИИН («Не имеется» if none) |
 | 12 | Earlier РПП applications | «Не обращался(ась)», or when, where and the decision |
 | 13 | Study and work | from the first school year to now, with exact dates, position and organisation, full address; every gap over 3 days gets its own row with the reason |
-| 14 | Criminal record | if none, copy the full sentence printed in the form |
+| 14 | Criminal record | if none, write the full sentence below; the blank form has only the question, not the sentence |
 | — | List of attached documents | only what is really handed in |
+
+Field 14, if there is no criminal record (text from Astana Hub's instructions):
+```
+Не был осужден вступившим в законную силу приговором суда за совершение уголовного проступка, либо тяжкого или особо тяжкого уголовного преступления, рецидив которого признан опасным.
+```
+A woman writes «Не была осуждена».
 
 **How the agent helps**
 1. Collect all the data into one sheet and have the person confirm it. The stage‑1 timeline and the hints in `kz-egov-p4109-application` (step 2) still help with fields 11 and 13.
@@ -109,6 +118,7 @@ Keep the РПП original. Take to the ЦОН, in person:
 Card fee, deadlines and registration afterwards: `kz-vnzh-dnr-roadmap`, stage 5.
 
 ## Not clear yet — ask the curator
+- What to write in «наименование органа полиции» at the top of the form.
 - What happens to eGov applications already filed and fees already paid there.
 - Whether the ЦОН returns the owner's consent: the original is needed at submission and again for the card. Until this is clear, ask the notary for two originals.
 - Whether non‑Russian criminal records still need an apostille. The new guide mentions only the translation. Keep the apostille until confirmed.
