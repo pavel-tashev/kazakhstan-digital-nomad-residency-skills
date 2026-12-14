@@ -1,12 +1,17 @@
 # Changelog
 
-## [Unreleased]
+## [2.1.0] — 2026-12-14
+- README: a warning that the information is not guaranteed and is valid as of 14 December 2026.
 - ИИН and registered address are now the required first step, with instructions: QazETA app, ЦОН, arrival notification by the flat owner.
 - Non‑Russian criminal records: apostille and notarized Russian translation are required.
 - README: open questions about the new process.
 - ЦОН receipt and 15 working days to fix papers (Interior Ministry order № 892, in force since 11 December 2026).
 - README: which version to use before and after 14 December 2026.
 - `kz-con-rpp-application` checked against the blank form «анкета ВНЖ.docx»: the criminal record sentence is not printed in the form, so its text is now given; added the police body line, the two signature places and the officer's part.
+
+### Not yet verified
+- The ЦОН procedure and the QazETA route: no reports from our contributors yet.
+- The open questions listed in the README.
 
 ## [2.0.0] — 2026-12-14
 New application procedure: since 14 December 2026 documents are handed in personally at the ЦОН instead of through eGov.

@@ -2,10 +2,13 @@
 
 [![Version](https://img.shields.io/github/v/release/pavel-tashev/kazakhstan-digital-nomad-residency-skills?label=version)](https://github.com/pavel-tashev/kazakhstan-digital-nomad-residency-skills/releases/latest)
 
+> [!WARNING]
+> **No guarantee.** The procedures change frequently, so we do not guarantee that the information here is still valid. To the best of our knowledge, it is valid as of **14 December 2026**; anything may have changed since. Always check the latest Astana Hub announcements and official sources before you act.
+
 Open, free skills and a knowledge base that let an AI agent (Claude or any other LLM agent) guide a foreigner step by step to a **Kazakhstan residence permit (ВНЖ / ПМЖ)** through the **Astana Hub Digital Nomad Residency** programme.
 
-> **Unofficial, community‑made.** Not affiliated with Astana Hub, the Ministry of Internal Affairs or any government body. Rules change often — always check the latest Astana Hub announcements and official sources before acting.
-> **Version 2.0.0** · covers the **ЦОН procedure announced on 14 December 2026** (from Astana Hub's guide, not yet tested by applicants); other facts verified in Almaty, October–December 2026.
+> **Unofficial, community‑made.** Not affiliated with Astana Hub, the Ministry of Internal Affairs or any government body.
+> **Version 2.1.0** · covers the **ЦОН procedure announced on 14 December 2026** (from Astana Hub's guide, not yet tested by applicants); other facts verified in Almaty, October–December 2026.
 
 ## Which version do I need?
 
@@ -14,7 +17,7 @@ Open, free skills and a knowledge base that let an AI agent (Claude or any other
 | When you apply | Process | Version |
 |---|---|---|
 | Before 14 December 2026 | Online on eGov, then originals to the migration service | [1.0.0](https://github.com/pavel-tashev/kazakhstan-digital-nomad-residency-skills/releases/tag/v1.0.0) |
-| From 14 December 2026 | In person at the ЦОН (Public Service Centre) | [2.0.0](https://github.com/pavel-tashev/kazakhstan-digital-nomad-residency-skills/releases/tag/v2.0.0) or newer |
+| From 14 December 2026 | In person at the ЦОН (Public Service Centre) | [2.x, latest](https://github.com/pavel-tashev/kazakhstan-digital-nomad-residency-skills/releases/latest) |
 
 Version 1 is a snapshot and is no longer updated. If you already applied on eGov, the current version still covers your case: see [`kz-egov-p4109-application`](skills/kz-egov-p4109-application/SKILL.md) and «Old route» in [`kz-vnzh-dnr-roadmap`](skills/kz-vnzh-dnr-roadmap/SKILL.md).
 
