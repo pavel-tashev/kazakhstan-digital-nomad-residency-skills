@@ -8,7 +8,7 @@
 Open, free skills and a knowledge base that let an AI agent (Claude or any other LLM agent) guide a foreigner step by step to a **Kazakhstan residence permit (ВНЖ / ПМЖ)** through the **Astana Hub Digital Nomad Residency** programme.
 
 > **Unofficial, community‑made.** Not affiliated with Astana Hub, the Ministry of Internal Affairs or any government body.
-> **Version 2.1.0** · covers the **ЦОН procedure announced on 14 December 2026** (from Astana Hub's guide, not yet tested by applicants); other facts verified in Almaty, October–December 2026.
+> **Version 2.1.1** · covers the **ЦОН procedure announced on 14 December 2026** (from Astana Hub's guide, not yet tested by applicants); other facts verified in Almaty, October–December 2026.
 
 ## Which version do I need?
 

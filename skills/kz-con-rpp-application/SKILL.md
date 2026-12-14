@@ -7,7 +7,7 @@ description: "Apply for the Kazakhstan Digital Nomad ВНЖ (РПП) in person a
 
 Companion to `kz-vnzh-dnr-roadmap`. Use when the person holds the ходатайство and has not applied yet. Replaces the online eGov application (`kz-egov-p4109-application`).
 
-Source: Astana Hub guide, form instructions and «Digital Nomad» channel posts of 14 Dec 2026. No applicant reports yet: treat practical details as untested and re‑check the channel before the visit.
+Source: Astana Hub guide, form instructions and «Digital Nomad» channel posts of 14 Dec 2026, including the additional recommendations for the form. No applicant reports yet: treat practical details as untested and re‑check the channel before the visit.
 
 Terms: ЦОН = Public Service Centre (PSC). РПП = permanent residence permit (PRP), the decision paper. ВНЖ = the plastic card issued after it.
 
@@ -66,7 +66,7 @@ Astana Hub sends the blank Word form («анкета ВНЖ.docx») in the «Dig
 | — | «Наименование органа полиции» (line under the title) | the police body that receives the application; the instructions do not explain it, so ask the curator for the exact name, or ask at the ЦОН |
 | — | Photo | 35×45 mm in the box on page 1 |
 | 1 | Legal status | «Иностранец»; ИИН, then the certificate number, date and place of issue and issuing authority, copied from the ИИН certificate |
-| 2 | Name | as in the passport, Russian and Latin; former names with reason and date |
+| 2 | Name | in full, as in the passport, Cyrillic and Latin; former names with reason and date; if never changed, «Не менял(а)» |
 | 3 | Birth | full date and country |
 | 4 | Citizenship | current |
 | 5 | Former citizenship | country, when, where and why it ended; otherwise «Не имел(а)» |
@@ -75,9 +75,9 @@ Astana Hub sends the blank Word form («анкета ВНЖ.docx») in the «Dig
 | 8 | Национальность | ethnicity, not citizenship. The form says it is optional («указывается по желанию»), the instructions say to fill it in |
 | 9 | Identity document | country, type, number, series if any, issue and expiry dates |
 | 10 | Address and phone in KZ | exactly as in the owner's consent; a working number (the SMS goes there) |
-| 11 | Family | parents, children, brothers, sisters, spouse: wherever they live, in contact or not, living or not. Relationship, name, year and country of birth, citizenship, address, ИИН («Не имеется» if none) |
+| 11 | Family | parents, children, brothers, sisters, spouse: wherever they live, in contact or not, living or not. Relationship, name, **full date of birth (day, month, year; the year alone is not enough)**, country of birth, citizenship, address, ИИН («Не имеется» if none) |
 | 12 | Earlier РПП applications | «Не обращался(ась)», or when, where and the decision |
-| 13 | Study and work | from the first school year to now, with exact dates, position and organisation, full address; every gap over 3 days gets its own row with the reason |
+| 13 | Study and work | from the first school year to now, with exact dates; full official name of each organisation or school; job title for every job. «Полный адрес места учёбы или работы» = **where the applicant lived at that time, not the address of the employer or school**: country, city, street, house, flat if any. Every gap over 3 days gets its own row with the reason |
 | 14 | Criminal record | if none, write the full sentence below; the blank form has only the question, not the sentence |
 | — | List of attached documents | only what is really handed in |
 

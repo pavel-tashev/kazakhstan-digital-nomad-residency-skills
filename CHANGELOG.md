@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.1] — 2026-12-14
+Corrections to the application form rules in `kz-con-rpp-application` and the checklist, from additional recommendations posted in the «Digital Nomad» channel:
+- Relatives: the full date of birth is required. Earlier versions said the year, which is not enough.
+- Study and work: the address is where the applicant lived at that time, not the address of the employer or school.
+- Full official names of employers and schools; a job title for every job.
+- Name never changed: write «Не менял(а)».
+
+If you filled in the form with an earlier version, check fields 2, 11 and 13 before the visit.
+
 ## [2.1.0] — 2026-12-14
 - README: a warning that the information is not guaranteed and is valid as of 14 December 2026.
 - ИИН and registered address are now the required first step, with instructions: QazETA app, ЦОН, arrival notification by the flat owner.

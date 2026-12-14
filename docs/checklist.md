@@ -47,6 +47,9 @@
 ## Stage 3 — form and visit
 - [ ] All form data collected and checked (family, address, full study/work history)
 - [ ] Form filled in Word, in Cyrillic, no dashes or abbreviations
+- [ ] Names in Cyrillic and Latin; «Не менял(а)» if never changed
+- [ ] Every relative: full date of birth, not only the year
+- [ ] Study and work: full official names, job titles, and the address where you lived at that time (not the employer's or school's)
 - [ ] Printed, NOT signed
 - [ ] Same Word file on a USB stick
 - [ ] Right ЦОН for the registered address
